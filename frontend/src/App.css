@@ -1,0 +1,132 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eee;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #333;
+  color: white;
+  padding: 10px 20px;
+}
+
+.navbar a,
+.navbar .link {
+  color: white;
+  margin-left: 15px;
+}
+
+.link {
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.card {
+  background: white;
+  width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+.field {
+  margin-bottom: 10px;
+}
+
+.field label {
+  display: block;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+button[type="submit"] {
+  padding: 8px 15px;
+}
+
+button:disabled {
+  opacity: 0.5;
+}
+
+.error {
+  color: red;
+  margin: 5px 0;
+}
+
+.success {
+  color: green;
+}
+
+.password-rules {
+  background: #fff4c2;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.password-rules p {
+  margin: 0;
+  font-style: italic;
+}
+
+.password-rules ul {
+  list-style: none;
+  padding: 0;
+  margin: 5px 0 0;
+}
+
+.valid {
+  color: green;
+}
+
+.invalid {
+  color: red;
+}
+
+.card.wide {
+  width: 600px;
+}
+
+.event-list {
+  list-style: none;
+  padding: 0;
+}
+
+.event-item {
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.event-item span {
+  font-size: 14px;
+  color: #555;
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.page-message {
+  text-align: center;
+  margin-top: 30px;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 60px;
+}
